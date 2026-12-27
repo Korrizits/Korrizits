@@ -1,16 +1,19 @@
-## Hi there 👋
+# Leon Miller
 
-<!--
-**Korrizits/Korrizits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web development · Systems experiments · Developer tools**
 
-Here are some ideas to get you started:
+I build websites for small businesses and use side projects to learn how software works under the hood. I’m preparing to study computer science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://leonsites.org/work) · [LinkedIn](https://www.linkedin.com/in/leon-miller-anderson/)
+
+## Selected projects
+
+| Project | What it shows |
+| --- | --- |
+| [Leon Sites](https://leonsites.org/work) | Live client websites, including a sports photography portfolio with a dedicated inquiry flow. |
+| [RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE) | An experimental Windows-first C++ game-platform prototype. |
+| [Codex Account Monitor](https://github.com/Korrizits/codex-account-monitor) | A developer tool built to make Codex account status easier to check. |
+
+## What I’m learning
+
+I’m interested in the parts of software you can test directly: whether a mobile flow is easy to finish, whether a tool gives useful feedback, and what happens when a system fails.
