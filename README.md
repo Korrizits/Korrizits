@@ -1,19 +1,18 @@
 # Leon Miller
 
-**Web development · Systems experiments · Developer tools**
+**Systems experiments · Game tooling · Developer tools**
 
-I build websites for small businesses and use side projects to learn how software works under the hood. I’m preparing to study computer science.
+I’m preparing to study computer science. I build prototypes to understand how parts of a system fit together, from a native game client to the tools used to build and test it.
 
-[Portfolio](https://leonsites.org/work) · [LinkedIn](https://www.linkedin.com/in/leon-miller-anderson/)
+[LinkedIn](https://www.linkedin.com/in/leon-miller-anderson/)
 
 ## Selected projects
 
-| Project | What it shows |
+| Project | What it explores |
 | --- | --- |
-| [Leon Sites](https://leonsites.org/work) | Live client websites, including a sports photography portfolio with a dedicated inquiry flow. |
-| [RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE) | An experimental Windows-first C++ game-platform prototype. |
+| [RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE) | A Windows-first C++ game-platform prototype with a native client and server. |
 | [Open Bot](https://github.com/Korrizits/Open-Bot) | An independent desktop workspace for AI-assisted projects, with support for multiple model providers. |
 
 ## What I’m learning
 
-I’m interested in the parts of software you can test directly: whether a mobile flow is easy to finish, whether a tool gives useful feedback, and what happens when a system fails.
+I’m interested in how software behaves in practice: how to reproduce a bug, make setup easier for the next person, and document what a prototype can and can’t do.
