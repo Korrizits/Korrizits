@@ -12,7 +12,7 @@ I build websites for small businesses and use side projects to learn how softwar
 | --- | --- |
 | [Leon Sites](https://leonsites.org/work) | Live client websites, including a sports photography portfolio with a dedicated inquiry flow. |
 | [RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE) | An experimental Windows-first C++ game-platform prototype. |
-| [Codex Account Monitor](https://github.com/Korrizits/codex-account-monitor) | A developer tool built to make Codex account status easier to check. |
+| [Open Bot](https://github.com/Korrizits/Open-Bot) | An independent desktop workspace for AI-assisted projects, with support for multiple model providers. |
 
 ## What I’m learning
 
