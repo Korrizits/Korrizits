@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 250" width="1080" height="250">
+<defs>
+  <radialGradient id="sky" cx="80%" cy="75%" r="75%">
+    <stop stop-color="#124459"/><stop offset=".54" stop-color="#0c2236"/><stop offset="1" stop-color="#091321"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#6594b8" opacity=".26"/></pattern>
+  <path id="tile" d="M0 0 20 10 0 20 -20 10Z"/>
+</defs>
+<rect width="1080" height="250" rx="16" fill="url(#sky)"/>
+<rect width="1080" height="250" rx="16" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="55" y="60" fill="#68f5ce" font-size="18" font-family="monospace" letter-spacing="3">@KORRIZITS</text>
+  <text x="51" y="144" fill="#f4f9ff" font-size="78" font-weight="bold" letter-spacing="-3">Leon Miller</text>
+  <text x="55" y="198" fill="#bfd4e9" font-size="25">Game tooling  ·  Developer tools</text>
+</g>
+<g stroke="#0c2035" stroke-width="1.4" stroke-linejoin="round">
+<g transform="translate(790 62.5)"><path fill="#142a47" d="M-20 10v15l20 10V20Z"/><path fill="#183452" d="M20 10v15l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 67.5)"><path fill="#142a47" d="M-20 10v10l20 10V20Z"/><path fill="#183452" d="M20 10v10l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 71.0)"><path fill="#142a47" d="M-20 10v17l20 10V20Z"/><path fill="#183452" d="M20 10v17l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(769 78.0)"><path fill="#142a47" d="M-20 10v10l20 10V20Z"/><path fill="#183452" d="M20 10v10l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 76.0)"><path fill="#142a47" d="M-20 10v12l20 10V20Z"/><path fill="#183452" d="M20 10v12l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(853 79.0)"><path fill="#142a47" d="M-20 10v9l20 10V20Z"/><path fill="#183452" d="M20 10v9l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(895 68.0)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(706 89.5)"><path fill="#142a47" d="M-20 10v9l20 10V20Z"/><path fill="#183452" d="M20 10v9l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(748 83.5)"><path fill="#142a47" d="M-20 10v15l20 10V20Z"/><path fill="#183452" d="M20 10v15l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 83.5)"><path fill="#142a47" d="M-20 10v15l20 10V20Z"/><path fill="#183452" d="M20 10v15l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 84.5)"><path fill="#142a47" d="M-20 10v14l20 10V20Z"/><path fill="#183452" d="M20 10v14l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(874 85.5)"><path fill="#142a47" d="M-20 10v13l20 10V20Z"/><path fill="#183452" d="M20 10v13l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(916 90.5)"><path fill="#142a47" d="M-20 10v8l20 10V20Z"/><path fill="#183452" d="M20 10v8l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(685 89.0)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 88.0)"><path fill="#183865" d="M-20 10v21l20 10V20Z"/><path fill="#214c7b" d="M20 10v21l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(769 93.0)"><path fill="#142a47" d="M-20 10v16l20 10V20Z"/><path fill="#183452" d="M20 10v16l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 82.0)"><path fill="#183865" d="M-20 10v27l20 10V20Z"/><path fill="#214c7b" d="M20 10v27l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(895 83.0)"><path fill="#183865" d="M-20 10v26l20 10V20Z"/><path fill="#214c7b" d="M20 10v26l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(937 101.0)"><path fill="#142a47" d="M-20 10v8l20 10V20Z"/><path fill="#183452" d="M20 10v8l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(664 105.5)"><path fill="#142a47" d="M-20 10v14l20 10V20Z"/><path fill="#183452" d="M20 10v14l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(706 105.5)"><path fill="#142a47" d="M-20 10v14l20 10V20Z"/><path fill="#183452" d="M20 10v14l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(748 99.5)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 100.5)"><path fill="#183865" d="M-20 10v19l20 10V20Z"/><path fill="#214c7b" d="M20 10v19l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 70.5)"><path fill="#1c5099" d="M-20 10v49l20 10V20Z"/><path fill="#2171c3" d="M20 10v49l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(874 70.5)"><path fill="#1c5099" d="M-20 10v49l20 10V20Z"/><path fill="#2171c3" d="M20 10v49l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(916 101.5)"><path fill="#183865" d="M-20 10v18l20 10V20Z"/><path fill="#214c7b" d="M20 10v18l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(958 111.5)"><path fill="#142a47" d="M-20 10v8l20 10V20Z"/><path fill="#183452" d="M20 10v8l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(643 114.0)"><path fill="#142a47" d="M-20 10v16l20 10V20Z"/><path fill="#183452" d="M20 10v16l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(685 114.0)"><path fill="#142a47" d="M-20 10v16l20 10V20Z"/><path fill="#183452" d="M20 10v16l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 109.0)"><path fill="#183865" d="M-20 10v21l20 10V20Z"/><path fill="#214c7b" d="M20 10v21l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(769 114.0)"><path fill="#142a47" d="M-20 10v16l20 10V20Z"/><path fill="#183452" d="M20 10v16l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 78.0)"><path fill="#1c5099" d="M-20 10v52l20 10V20Z"/><path fill="#2171c3" d="M20 10v52l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(853 27.0)"><path fill="#26c6a2" d="M-20 10v103l20 10V20Z"/><path fill="#56efc7" d="M20 10v103l-20 10V20Z"/><path fill="#b4ffde" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(937 108.0)"><path fill="#183865" d="M-20 10v22l20 10V20Z"/><path fill="#214c7b" d="M20 10v22l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(979 124.0)"><path fill="#142a47" d="M-20 10v6l20 10V20Z"/><path fill="#183452" d="M20 10v6l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(622 120.5)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(664 125.5)"><path fill="#142a47" d="M-20 10v15l20 10V20Z"/><path fill="#183452" d="M20 10v15l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(706 102.5)"><path fill="#1c5099" d="M-20 10v38l20 10V20Z"/><path fill="#2171c3" d="M20 10v38l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(748 110.5)"><path fill="#183865" d="M-20 10v30l20 10V20Z"/><path fill="#214c7b" d="M20 10v30l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 99.5)"><path fill="#1c5099" d="M-20 10v41l20 10V20Z"/><path fill="#2171c3" d="M20 10v41l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 48.5)"><path fill="#26c6a2" d="M-20 10v92l20 10V20Z"/><path fill="#56efc7" d="M20 10v92l-20 10V20Z"/><path fill="#b4ffde" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(874 51.5)"><path fill="#11968f" d="M-20 10v89l20 10V20Z"/><path fill="#21beb0" d="M20 10v89l-20 10V20Z"/><path fill="#40efc8" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(916 98.5)"><path fill="#1c5099" d="M-20 10v42l20 10V20Z"/><path fill="#2171c3" d="M20 10v42l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(958 129.5)"><path fill="#142a47" d="M-20 10v11l20 10V20Z"/><path fill="#183452" d="M20 10v11l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(1000 129.5)"><path fill="#142a47" d="M-20 10v11l20 10V20Z"/><path fill="#183452" d="M20 10v11l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(643 143.0)"><path fill="#142a47" d="M-20 10v8l20 10V20Z"/><path fill="#183452" d="M20 10v8l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(685 124.0)"><path fill="#183865" d="M-20 10v27l20 10V20Z"/><path fill="#214c7b" d="M20 10v27l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 90.0)"><path fill="#1279a4" d="M-20 10v61l20 10V20Z"/><path fill="#1a9bc4" d="M20 10v61l-20 10V20Z"/><path fill="#36c8e9" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(769 117.0)"><path fill="#183865" d="M-20 10v34l20 10V20Z"/><path fill="#214c7b" d="M20 10v34l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 87.0)"><path fill="#1279a4" d="M-20 10v64l20 10V20Z"/><path fill="#1a9bc4" d="M20 10v64l-20 10V20Z"/><path fill="#36c8e9" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(853 51.0)"><path fill="#26c6a2" d="M-20 10v100l20 10V20Z"/><path fill="#56efc7" d="M20 10v100l-20 10V20Z"/><path fill="#b4ffde" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(895 94.0)"><path fill="#1279a4" d="M-20 10v57l20 10V20Z"/><path fill="#1a9bc4" d="M20 10v57l-20 10V20Z"/><path fill="#36c8e9" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(937 126.0)"><path fill="#183865" d="M-20 10v25l20 10V20Z"/><path fill="#214c7b" d="M20 10v25l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(979 138.0)"><path fill="#142a47" d="M-20 10v13l20 10V20Z"/><path fill="#183452" d="M20 10v13l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(622 150.5)"><path fill="#142a47" d="M-20 10v11l20 10V20Z"/><path fill="#183452" d="M20 10v11l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(664 133.5)"><path fill="#183865" d="M-20 10v28l20 10V20Z"/><path fill="#214c7b" d="M20 10v28l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(706 102.5)"><path fill="#1279a4" d="M-20 10v59l20 10V20Z"/><path fill="#1a9bc4" d="M20 10v59l-20 10V20Z"/><path fill="#36c8e9" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(748 99.5)"><path fill="#1279a4" d="M-20 10v62l20 10V20Z"/><path fill="#1a9bc4" d="M20 10v62l-20 10V20Z"/><path fill="#36c8e9" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 132.5)"><path fill="#183865" d="M-20 10v29l20 10V20Z"/><path fill="#214c7b" d="M20 10v29l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 106.5)"><path fill="#1279a4" d="M-20 10v55l20 10V20Z"/><path fill="#1a9bc4" d="M20 10v55l-20 10V20Z"/><path fill="#36c8e9" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(874 109.5)"><path fill="#1c5099" d="M-20 10v52l20 10V20Z"/><path fill="#2171c3" d="M20 10v52l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(958 144.5)"><path fill="#142a47" d="M-20 10v17l20 10V20Z"/><path fill="#183452" d="M20 10v17l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(1000 152.5)"><path fill="#142a47" d="M-20 10v9l20 10V20Z"/><path fill="#183452" d="M20 10v9l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(643 157.0)"><path fill="#142a47" d="M-20 10v15l20 10V20Z"/><path fill="#183452" d="M20 10v15l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(685 136.0)"><path fill="#1c5099" d="M-20 10v36l20 10V20Z"/><path fill="#2171c3" d="M20 10v36l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 119.0)"><path fill="#1c5099" d="M-20 10v53l20 10V20Z"/><path fill="#2171c3" d="M20 10v53l-20 10V20Z"/><path fill="#428ff0" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(769 144.0)"><path fill="#183865" d="M-20 10v28l20 10V20Z"/><path fill="#214c7b" d="M20 10v28l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 151.0)"><path fill="#183865" d="M-20 10v21l20 10V20Z"/><path fill="#214c7b" d="M20 10v21l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(853 142.0)"><path fill="#183865" d="M-20 10v30l20 10V20Z"/><path fill="#214c7b" d="M20 10v30l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(895 152.0)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(937 155.0)"><path fill="#142a47" d="M-20 10v17l20 10V20Z"/><path fill="#183452" d="M20 10v17l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(979 152.0)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(664 164.5)"><path fill="#183865" d="M-20 10v18l20 10V20Z"/><path fill="#214c7b" d="M20 10v18l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(748 154.5)"><path fill="#183865" d="M-20 10v28l20 10V20Z"/><path fill="#214c7b" d="M20 10v28l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 157.5)"><path fill="#183865" d="M-20 10v25l20 10V20Z"/><path fill="#214c7b" d="M20 10v25l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 170.5)"><path fill="#142a47" d="M-20 10v12l20 10V20Z"/><path fill="#183452" d="M20 10v12l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(874 157.5)"><path fill="#183865" d="M-20 10v25l20 10V20Z"/><path fill="#214c7b" d="M20 10v25l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(916 174.5)"><path fill="#142a47" d="M-20 10v8l20 10V20Z"/><path fill="#183452" d="M20 10v8l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(958 170.5)"><path fill="#142a47" d="M-20 10v12l20 10V20Z"/><path fill="#183452" d="M20 10v12l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(685 171.0)"><path fill="#183865" d="M-20 10v22l20 10V20Z"/><path fill="#214c7b" d="M20 10v22l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 165.0)"><path fill="#183865" d="M-20 10v28l20 10V20Z"/><path fill="#214c7b" d="M20 10v28l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 182.0)"><path fill="#142a47" d="M-20 10v11l20 10V20Z"/><path fill="#183452" d="M20 10v11l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(853 180.0)"><path fill="#142a47" d="M-20 10v13l20 10V20Z"/><path fill="#183452" d="M20 10v13l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(895 187.0)"><path fill="#142a47" d="M-20 10v6l20 10V20Z"/><path fill="#183452" d="M20 10v6l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(937 176.0)"><path fill="#142a47" d="M-20 10v17l20 10V20Z"/><path fill="#183452" d="M20 10v17l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(706 188.5)"><path fill="#142a47" d="M-20 10v15l20 10V20Z"/><path fill="#183452" d="M20 10v15l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(748 181.5)"><path fill="#183865" d="M-20 10v22l20 10V20Z"/><path fill="#214c7b" d="M20 10v22l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 187.5)"><path fill="#142a47" d="M-20 10v16l20 10V20Z"/><path fill="#183452" d="M20 10v16l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 197.5)"><path fill="#142a47" d="M-20 10v6l20 10V20Z"/><path fill="#183452" d="M20 10v6l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(874 194.5)"><path fill="#142a47" d="M-20 10v9l20 10V20Z"/><path fill="#183452" d="M20 10v9l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(916 184.5)"><path fill="#183865" d="M-20 10v19l20 10V20Z"/><path fill="#214c7b" d="M20 10v19l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(727 195.0)"><path fill="#183865" d="M-20 10v19l20 10V20Z"/><path fill="#214c7b" d="M20 10v19l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(769 202.0)"><path fill="#142a47" d="M-20 10v12l20 10V20Z"/><path fill="#183452" d="M20 10v12l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 194.0)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(895 194.0)"><path fill="#183865" d="M-20 10v20l20 10V20Z"/><path fill="#214c7b" d="M20 10v20l-20 10V20Z"/><path fill="#305f97" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(790 208.5)"><path fill="#142a47" d="M-20 10v16l20 10V20Z"/><path fill="#183452" d="M20 10v16l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(832 211.5)"><path fill="#142a47" d="M-20 10v13l20 10V20Z"/><path fill="#183452" d="M20 10v13l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+<g transform="translate(811 223.0)"><path fill="#142a47" d="M-20 10v12l20 10V20Z"/><path fill="#183452" d="M20 10v12l-20 10V20Z"/><path fill="#204266" d="M0 0 20 10 0 20 -20 10Z"/></g>
+</g></svg>
