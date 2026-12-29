@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" role="img" aria-labelledby="title desc">
+  <title id="title">An empty game server gets a 30-second grace period</title>
+  <desc id="desc">The first countdown ends when a player returns at 20 seconds. The game empties at 30 seconds. The next countdown runs until shutdown at 60 seconds.</desc>
+  <rect width="720" height="210" rx="12" fill="#0d1117"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle">
+    <path d="M48 76V146 M256 52V146 M360 76V146 M672 52V146" stroke="#8b949e" stroke-dasharray="4 4" stroke-width="2"/>
+    <g fill="#c9d1d9">
+      <text x="48" y="182">0s</text>
+      <text x="256" y="182">20s</text>
+      <text x="360" y="182">30s</text>
+      <text x="672" y="182">60s</text>
+    </g>
+    <g font-weight="bold">
+      <rect x="48" y="74" width="206" height="58" rx="4" fill="#243244"/>
+      <rect x="258" y="74" width="100" height="58" rx="4" fill="#14452c"/>
+      <rect x="362" y="74" width="310" height="58" rx="4" fill="#243244"/>
+      <text x="151" y="112" fill="#d7e7fc">Empty</text>
+      <text x="308" y="112" fill="#82ee9d">In use</text>
+      <text x="517" y="112" fill="#d7e7fc">Empty for 30s</text>
+    </g>
+    <text x="256" y="42" fill="#82ee9d">Player returns</text>
+    <text x="672" y="42" fill="#e6edf3" text-anchor="end">Server stops</text>
+  </g>
+</svg>

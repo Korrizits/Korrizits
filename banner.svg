@@ -1,23 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160" role="img" aria-labelledby="title">
-  <title id="title">Leon Miller · @Korrizits</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="152" viewBox="0 0 960 152" role="img" aria-labelledby="title">
+  <title id="title">Leon Miller · Aspiring AI engineer</title>
   <defs>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <rect x="2" y="2" width="12" height="12" rx="2" fill="#161b22"/>
+      <rect x="2" y="2" width="12" height="12" rx="2" fill="#1a222b"/>
     </pattern>
   </defs>
-  <rect width="960" height="160" rx="12" fill="#0d1117"/>
-  <text x="32" y="85" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Leon Miller</text>
-  <text x="35" y="121" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9198a1">@Korrizits</text>
-  <g transform="translate(448 24)">
+  <rect width="960" height="152" rx="12" fill="#0d1117"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="28" y="81" font-size="56" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Leon Miller</text>
+    <text x="30" y="117" font-size="25" fill="#b1bac4">Aspiring AI engineer</text>
+  </g>
+  <g transform="translate(448 20) scale(1)">
     <rect width="480" height="112" fill="url(#grid)"/>
     <g fill="#0e4429">
-      <rect x="130" y="2" width="12" height="12" rx="2"/><rect x="194" y="2" width="12" height="12" rx="2"/>
+      <rect x="130" y="2" width="12" height="12" rx="2"/>
+      <rect x="194" y="2" width="12" height="12" rx="2"/>
       <rect x="82" y="18" width="12" height="12" rx="2"/>
       <rect x="114" y="34" width="12" height="12" rx="2"/>
-      <rect x="34" y="50" width="12" height="12" rx="2"/><rect x="82" y="50" width="12" height="12" rx="2"/><rect x="194" y="50" width="12" height="12" rx="2"/>
+      <rect x="34" y="50" width="12" height="12" rx="2"/>
+      <rect x="82" y="50" width="12" height="12" rx="2"/>
+      <rect x="194" y="50" width="12" height="12" rx="2"/>
       <rect x="66" y="66" width="12" height="12" rx="2"/>
-      <rect x="98" y="82" width="12" height="12" rx="2"/><rect x="146" y="82" width="12" height="12" rx="2"/>
-      <rect x="50" y="98" width="12" height="12" rx="2"/><rect x="178" y="98" width="12" height="12" rx="2"/>
+      <rect x="98" y="82" width="12" height="12" rx="2"/>
+      <rect x="146" y="82" width="12" height="12" rx="2"/>
+      <rect x="50" y="98" width="12" height="12" rx="2"/>
+      <rect x="178" y="98" width="12" height="12" rx="2"/>
     </g>
     <g fill="#006d32">
       <rect x="162" y="2" width="12" height="12" rx="2"/>
@@ -33,13 +40,36 @@
       <rect x="178" y="66" width="12" height="12" rx="2"/>
     </g>
     <g fill="#39d353">
-      <rect x="242" y="2" width="12" height="12" rx="2"/><rect x="338" y="2" width="12" height="12" rx="2"/><rect x="434" y="2" width="12" height="12" rx="2"/>
-      <rect x="242" y="18" width="12" height="12" rx="2"/><rect x="338" y="18" width="12" height="12" rx="2"/><rect x="354" y="18" width="12" height="12" rx="2"/><rect x="418" y="18" width="12" height="12" rx="2"/><rect x="434" y="18" width="12" height="12" rx="2"/>
-      <rect x="242" y="34" width="12" height="12" rx="2"/><rect x="338" y="34" width="12" height="12" rx="2"/><rect x="370" y="34" width="12" height="12" rx="2"/><rect x="402" y="34" width="12" height="12" rx="2"/><rect x="434" y="34" width="12" height="12" rx="2"/>
-      <rect x="242" y="50" width="12" height="12" rx="2"/><rect x="338" y="50" width="12" height="12" rx="2"/><rect x="386" y="50" width="12" height="12" rx="2"/><rect x="434" y="50" width="12" height="12" rx="2"/>
-      <rect x="242" y="66" width="12" height="12" rx="2"/><rect x="338" y="66" width="12" height="12" rx="2"/><rect x="434" y="66" width="12" height="12" rx="2"/>
-      <rect x="242" y="82" width="12" height="12" rx="2"/><rect x="338" y="82" width="12" height="12" rx="2"/><rect x="434" y="82" width="12" height="12" rx="2"/>
-      <rect x="242" y="98" width="12" height="12" rx="2"/><rect x="258" y="98" width="12" height="12" rx="2"/><rect x="274" y="98" width="12" height="12" rx="2"/><rect x="290" y="98" width="12" height="12" rx="2"/><rect x="306" y="98" width="12" height="12" rx="2"/><rect x="338" y="98" width="12" height="12" rx="2"/><rect x="434" y="98" width="12" height="12" rx="2"/>
+      <rect x="242" y="2" width="12" height="12" rx="2"/>
+      <rect x="338" y="2" width="12" height="12" rx="2"/>
+      <rect x="434" y="2" width="12" height="12" rx="2"/>
+      <rect x="242" y="18" width="12" height="12" rx="2"/>
+      <rect x="338" y="18" width="12" height="12" rx="2"/>
+      <rect x="354" y="18" width="12" height="12" rx="2"/>
+      <rect x="418" y="18" width="12" height="12" rx="2"/>
+      <rect x="434" y="18" width="12" height="12" rx="2"/>
+      <rect x="242" y="34" width="12" height="12" rx="2"/>
+      <rect x="338" y="34" width="12" height="12" rx="2"/>
+      <rect x="370" y="34" width="12" height="12" rx="2"/>
+      <rect x="402" y="34" width="12" height="12" rx="2"/>
+      <rect x="434" y="34" width="12" height="12" rx="2"/>
+      <rect x="242" y="50" width="12" height="12" rx="2"/>
+      <rect x="338" y="50" width="12" height="12" rx="2"/>
+      <rect x="386" y="50" width="12" height="12" rx="2"/>
+      <rect x="434" y="50" width="12" height="12" rx="2"/>
+      <rect x="242" y="66" width="12" height="12" rx="2"/>
+      <rect x="338" y="66" width="12" height="12" rx="2"/>
+      <rect x="434" y="66" width="12" height="12" rx="2"/>
+      <rect x="242" y="82" width="12" height="12" rx="2"/>
+      <rect x="338" y="82" width="12" height="12" rx="2"/>
+      <rect x="434" y="82" width="12" height="12" rx="2"/>
+      <rect x="242" y="98" width="12" height="12" rx="2"/>
+      <rect x="258" y="98" width="12" height="12" rx="2"/>
+      <rect x="274" y="98" width="12" height="12" rx="2"/>
+      <rect x="290" y="98" width="12" height="12" rx="2"/>
+      <rect x="306" y="98" width="12" height="12" rx="2"/>
+      <rect x="338" y="98" width="12" height="12" rx="2"/>
+      <rect x="434" y="98" width="12" height="12" rx="2"/>
     </g>
   </g>
 </svg>
