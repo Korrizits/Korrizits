@@ -2,7 +2,7 @@
 
 # What all caps sound like
 
-In my browser remake of Ditty, you type a message and a local Node.js server turns it into a sung video.
+I rebuilt Ditty to turn typed messages into sung videos. The browser version uses a local Node.js server. The [iPhone app](https://github.com/Korrizits/ditty-revival/tree/main/ios) renders on the phone with ONNX Runtime and AVFoundation.
 
 <p align="center">
   <img width="27%" src="https://raw.githubusercontent.com/Korrizits/ditty-revival/fd01873966ea55210f310de5b95744a695515153/docs/screens/home.png" alt="Ditty home screen with the featured cat video">
@@ -24,4 +24,4 @@ The [timing code](https://github.com/Korrizits/ditty-revival/blob/fd01873966ea55
 
 The [regression test](https://github.com/Korrizits/ditty-revival/blob/fd01873966ea55210f310de5b95744a695515153/backend/test/spanish.test.js#L33-L49) checks both Spanish voices. It compares the emphasized vowels with the highlighted word on screen, then checks that an all-caps sentence keeps the same timing as its lowercase version.
 
-[See the fix](https://github.com/Korrizits/ditty-revival/commit/cf1f00b85115b301b8ab6091d1694c790d176a9d) · [Run Ditty locally](https://github.com/Korrizits/ditty-revival#run-it)
+[See the fix](https://github.com/Korrizits/ditty-revival/commit/cf1f00b85115b301b8ab6091d1694c790d176a9d) · [Run Ditty locally](https://github.com/Korrizits/ditty-revival#get-the-app)

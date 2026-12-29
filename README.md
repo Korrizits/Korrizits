@@ -13,15 +13,21 @@ I’m learning prompt engineering by writing and testing the instructions Open B
 
 ### <img src="./assets/chat.svg" width="24" align="absmiddle" alt=""> &nbsp;Open Bot
 
-Open Bot brings assistants from different AI providers into one chat on Windows. One test checks when “continue” means “pick up where we left off.”
+In Open Bot, I can ask one assistant to write a draft and another to review it in the same chat. I’m working on Mac and iPhone versions alongside the Windows app.
 
-[Prompt tests](./notes/open-bot.md) · [Source](https://github.com/Korrizits/Open-Bot) · [Download](https://github.com/Korrizits/Open-Bot/releases/latest)
+[Prompt tests](./notes/open-bot.md) · [Cross-platform development](https://github.com/Korrizits/Open-Bot/tree/feature/standalone-desktop) · [Windows release](https://github.com/Korrizits/Open-Bot/releases/latest)
+
+### <img src="./assets/island.svg" width="24" align="absmiddle" alt=""> &nbsp;Grow an Island · Beacon Bay
+
+My Roblox game starts with a mango tree. Across eight islands, you can fish at Pearl Shoals, team up for Fruit Fall and build a Ferris wheel at Sunset Fair.
+
+[Roblox game page](https://www.roblox.com/games/80804407262379/Grow-an-Island-Beacon-Bay) · Friends-only playtest
 
 ### <img src="./assets/voice.svg" width="24" align="absmiddle" alt=""> &nbsp;Ditty Revival
 
-I rebuilt Ditty for the browser after the original servers went offline. Type a message and a local Node.js server sings it back with the words on screen.
+I rebuilt Ditty so you can turn a message into a sung lyric video on Mac, Windows or iPhone. Once you install the voices, all 19 presets work offline. The iPhone build requires signing.
 
-[Syncing lyrics and vocals](./notes/ditty.md) · [Source](https://github.com/Korrizits/ditty-revival)
+[Syncing lyrics and vocals](./notes/ditty.md) · [Source](https://github.com/Korrizits/ditty-revival) · [Downloads](https://github.com/Korrizits/ditty-revival/releases/latest) · [iPhone setup](https://github.com/Korrizits/ditty-revival/tree/main/ios)
 
 ### <img src="./assets/world.svg" width="24" align="absmiddle" alt=""> &nbsp;RBLX-CLONE
 
