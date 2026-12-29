@@ -1,14 +1,16 @@
 <img src="./banner.svg" width="100%" alt="Leon Miller · @Korrizits">
 
-I build game editors and desktop apps. I’m preparing to study computer science.
+I want to become an **AI engineer**. I’m especially interested in **prompt engineering** and how small changes in wording can make an AI assistant follow instructions more reliably.
+
+I hope to study computer science or artificial intelligence at **Purdue University in West Lafayette** and build a strong foundation in software engineering.
 
 <a href="https://www.linkedin.com/in/leon-miller-anderson/"><img src="./assets/linkedin.svg" height="17" alt="" align="absmiddle"> LinkedIn</a> &nbsp; &nbsp; <a href="https://www.youtube.com/@Korrizits"><img src="./assets/youtube.svg" height="18" alt="" align="absmiddle"> YouTube</a> &nbsp; &nbsp; [Repositories](https://github.com/Korrizits?tab=repositories)
 
 ### Projects
 
-**[RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE)** · A C++ game platform with a [world editor](https://github.com/Korrizits/RBLX-CLONE/blob/main/src/Editor.cpp), client and server.
+**[Open Bot](https://github.com/Korrizits/Open-Bot)** · I built this Windows app to bring AI assistants from different providers into one chat. [Download](https://github.com/Korrizits/Open-Bot/releases/latest)
 
-**[Open Bot](https://github.com/Korrizits/Open-Bot)** · A Windows app for chatting with multiple AI assistants. [Download](https://github.com/Korrizits/Open-Bot/releases/latest)
+**[RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE)** · A C++ game platform with a [world editor](https://github.com/Korrizits/RBLX-CLONE/blob/main/src/Editor.cpp), client and server.
 
 **[Ditty Revival](https://github.com/Korrizits/ditty-revival)** · An Android app that turns text into [short music videos](https://github.com/Korrizits/ditty-revival/tree/main/samples).
 
