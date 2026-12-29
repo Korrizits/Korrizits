@@ -1,24 +1,22 @@
-<img src="./banner.svg" width="100%" alt="Leon Miller (@Korrizits) · Game tooling and developer tools">
+<img src="./banner.svg" width="100%" alt="Leon Miller · @Korrizits">
 
-I’m Leon. I build game editors, desktop tools and the services behind them. As I prepare to study computer science, I’m learning how to track a bug across a client and server and make my projects easier for someone else to run.
+<a href="https://www.linkedin.com/in/leon-miller-anderson/"><img src="./assets/linkedin.svg" height="17" alt="" align="absmiddle"> <strong>LinkedIn</strong></a> &nbsp; &nbsp; <a href="https://www.youtube.com/@Korrizits"><img src="./assets/youtube.svg" height="18" alt="" align="absmiddle"> <strong>YouTube</strong></a> &nbsp; &nbsp; [Repositories](https://github.com/Korrizits?tab=repositories) &nbsp; &nbsp; [Commits](https://github.com/search?q=author%3AKorrizits+is%3Apublic&type=commits)
 
-[LinkedIn](https://www.linkedin.com/in/leon-miller-anderson/) · [All repositories](https://github.com/Korrizits?tab=repositories) · [My public commits](https://github.com/search?q=author%3AKorrizits+is%3Apublic&type=commits)
+I’m Leon. I build game tools and desktop apps while I prepare to study computer science. Right now I’m learning how to get the same world to load in an editor, a game client and a server.
 
-## GitHub activity
+### What I’m building
 
-<a href="https://github.com/search?q=author%3AKorrizits+is%3Apublic&type=commits"><img width="39%" alt="Leon’s GitHub stats including commits over the past year" src="https://github-readme-stats-fast.vercel.app/api?username=Korrizits&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=091321&amp;title_color=68f5ce&amp;text_color=dceafa&amp;icon_color=68f5ce&amp;custom_title=GitHub%20stats&amp;card_width=320&amp;disable_animations=true&amp;hide=contribs"></a>
-<a href="https://github.com/Korrizits?tab=overview"><img width="59%" alt="Daily GitHub contributions over the past month" src="https://github-readme-activity-graph.vercel.app/graph?username=Korrizits&amp;bg_color=091321&amp;color=bfdaef&amp;line=40efc8&amp;point=ffffff&amp;area=true&amp;area_color=25beac&amp;hide_border=true&amp;radius=14&amp;custom_title=Daily%20contributions"></a>
+**[RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE)** · C++ and OpenGL<br>
+A Windows game platform prototype. You can place objects in [the editor](https://github.com/Korrizits/RBLX-CLONE/blob/main/src/Editor.cpp), save the world and run it on a local server.
 
-## Selected projects
+**[Open Bot](https://github.com/Korrizits/Open-Bot)** · JavaScript<br>
+A Windows app where you can bring assistants from different AI providers into the same chat. [Download the latest release](https://github.com/Korrizits/Open-Bot/releases/latest)
 
-### [RBLX-CLONE](https://github.com/Korrizits/RBLX-CLONE) · C++17, OpenGL, Node.js
+**[Ditty Revival](https://github.com/Korrizits/ditty-revival)** · Kotlin and Node.js<br>
+I rebuilt a text-to-song app after the original servers went offline. Type a message and the app sings it back in a [short lyric video](https://github.com/Korrizits/ditty-revival/tree/main/samples).
 
-A Windows game platform prototype. I’m exploring how a world editor, a native client and a game server work together, from placing objects in Studio to launching a local game.
+### GitHub activity
 
-### [Open Bot](https://github.com/Korrizits/Open-Bot) · JavaScript, Windows
+[![All-time public commits](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%253AKorrizits%2Bis%253Apublic%26per_page%3D1&query=%24.total_count&label=public%20commits%20%C2%B7%20all%20time&color=286655&labelColor=102f2b&style=flat-square)](https://github.com/search?q=author%3AKorrizits+is%3Apublic&type=commits)
 
-A desktop workspace where AI assistants can work together in one chat. You can choose a model provider for each assistant, give it an isolated browser and schedule recurring tasks.
-
-### [Ditty Revival](https://github.com/Korrizits/ditty-revival) · Kotlin, Jetpack Compose, Node.js
-
-An Android app that turns a typed message into a short lyric video. The server fits the words to a melody, synthesizes vocals and mixes them with sampled instruments. [Watch the samples](https://github.com/Korrizits/ditty-revival/tree/main/samples).
+<a href="https://github.com/Korrizits?tab=overview#js-contribution-activity-description"><img src="https://ghchart.rshah.org/Korrizits" width="100%" alt="Daily GitHub contributions over the past year. Darker green means more contributions."></a>
