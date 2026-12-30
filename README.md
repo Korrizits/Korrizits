@@ -5,17 +5,25 @@
 </picture>
 </p>
 
-I’m learning prompt engineering by writing and testing the instructions Open Bot sends to AI models. I hope to study computer science or AI at **Purdue University in West Lafayette** and focus on software engineering.
+I’m Leon. I build software that runs locally, from a singing video app to an AI assistant for a desk phone. I hope to study computer science or AI at **Purdue University in West Lafayette** and focus on software engineering.
 
 <a href="https://www.linkedin.com/in/leon-miller-anderson/"><img src="./assets/linkedin.svg" height="17" alt="" align="absmiddle"> LinkedIn</a> &nbsp; &nbsp; <a href="https://www.youtube.com/@Korrizits"><img src="./assets/youtube.svg" height="18" alt="" align="absmiddle"> YouTube</a>
+
+## <img src="./assets/phone.svg" width="24" align="absmiddle" alt=""> &nbsp;Deskline AI · In development
+
+**What if I could pick up a desk phone and call an AI assistant, even when the internet is down?**
+
+I’m connecting a **Poly VVX 250** to a Windows laptop over Ethernet. The phone handles the call, and the laptop runs a small language model. My goal is two-way calling so I can dial the assistant or have it ring me back.
+
+[Follow the Deskline AI build](https://github.com/Korrizits/Deskline-AI)
 
 ## Selected work
 
 ### <img src="./assets/chat.svg" width="24" align="absmiddle" alt=""> &nbsp;Open Bot
 
-In Open Bot, I can ask one assistant to write a draft and another to review it in the same chat. I’m working on Mac and iPhone versions alongside the Windows app.
+In Open Bot, I can ask one assistant to write a draft and another to review it in the same chat. Open Bot now runs on Windows, Mac and iPhone. Each device keeps its own workspace, and I can chat offline on my iPhone.
 
-[Prompt tests](./notes/open-bot.md) · [Cross-platform development](https://github.com/Korrizits/Open-Bot/tree/feature/standalone-desktop) · [Windows release](https://github.com/Korrizits/Open-Bot/releases/latest)
+[Prompt tests](./notes/open-bot.md) · [Source](https://github.com/Korrizits/Open-Bot) · [Downloads for all three platforms](https://github.com/Korrizits/Open-Bot/releases/latest)
 
 ### <img src="./assets/island.svg" width="24" align="absmiddle" alt=""> &nbsp;Grow an Island · Beacon Bay
 
@@ -25,9 +33,9 @@ My Roblox game starts with a mango tree. Across eight islands, you can fish at P
 
 ### <img src="./assets/voice.svg" width="24" align="absmiddle" alt=""> &nbsp;Ditty Revival
 
-I rebuilt Ditty so you can turn a message into a sung lyric video on Mac, Windows or iPhone. Once you install the voices, all 19 presets work offline. The iPhone build requires signing.
+I rebuilt Ditty so you can turn a message into a sung lyric video on Mac, Windows or iPhone. All 19 Classic voices come built in and work offline. On iPhone, even the video export runs on the device.
 
-[Syncing lyrics and vocals](./notes/ditty.md) · [Source](https://github.com/Korrizits/ditty-revival) · [Downloads](https://github.com/Korrizits/ditty-revival/releases/latest) · [iPhone setup](https://github.com/Korrizits/ditty-revival/tree/main/ios)
+[Watch a sample](https://github.com/Korrizits/ditty-revival/blob/v0.4.0/web/featured.mp4) · [Syncing lyrics and vocals](./notes/ditty.md) · [Source](https://github.com/Korrizits/ditty-revival) · [Downloads](https://github.com/Korrizits/ditty-revival/releases/latest) · [iPhone setup](https://github.com/Korrizits/ditty-revival/tree/main/ios)
 
 ### <img src="./assets/world.svg" width="24" align="absmiddle" alt=""> &nbsp;RBLX-CLONE
 
